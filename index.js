@@ -48,16 +48,16 @@ function playGame() {
         if(humanChoice == compChoice) {
             console.log('It\'s a tie!');
         } else if(humanChoice == 'rock' && compChoice == 'paper') {
-            console.log(`You lose! ${humanChoice} beats ${compChoice}!`)
+            console.log(`You lose, ${compChoice} beats ${humanChoice}!`)
             return computerScore+=1;
         } else if(humanChoice == 'paper' && compChoice == 'scissors') {
-            console.log(`You lose! ${humanChoice} beats ${compChoice}!`);
+            console.log(`You lose, ${compChoice} beat ${humanChoice}!`);
             return computerScore+=1;
         } else if(humanChoice == 'scissors' && compChoice == 'rock') {
-            console.log(`You lose! ${humanChoice} beats ${compChoice}!`);
+            console.log(`You lose, ${compChoice} beats ${humanChoice}!`);
             return computerScore+=1;
         } else {
-            console.log(`You\'ve won! ${humanChoice} beats ${compChoice}!`);
+            console.log(`You\'ve won, ${humanChoice} beat${humanChoice == 'scissors' ? '' : 's'} ${compChoice}!`);
             return humanScore+=1;
         }
     }
